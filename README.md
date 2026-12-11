@@ -24,4 +24,4 @@ python -m http.server 8000
 
 ---
 
-*Gears of War © The Coalition / Microsoft.* Fan project by [Δ47](https://guns.lol/akilluminati47).
+*Gears of War © The Coalition / Microsoft.* Fan project by [Δ47](https://links.akilluminati47.pages.dev).
